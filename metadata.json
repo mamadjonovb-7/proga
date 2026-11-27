@@ -1,0 +1,6 @@
+{
+  "name": "Росток — Трекер привычек",
+  "description": "Светло-зеленый трекер привычек со счетчиками по каждой привычке, подробной статистикой и функцией обнуления.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
